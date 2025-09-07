@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <%- include ('header.ejs')%>
+    <main>
+        <h2 class="home">Home page</h2>
+        <form action="/submit" method="post">
+            <input type="text" placeholder="Essay title" class="title" name="title">
+            <input type="text" placeholder="What are you thinking about!" class="text" name="essay" id="text">
+            <input type="submit" class="submit" value="add an essay">
+        </form><br><br>
+        <h1 class="home-title">Essays</h1>
+        <% if (locals.essays){%>
+            <% essays.forEach(e =>{%>
+              <div class="essay">
+                <a href="/essays/<%= e.title %>" ><%=e.title%></a>
+                
+                <div class="buttons">
+                    <button><a href="/essays/<%= e.title %>/Delete">Delete</a></button>
+                    <button><a href="/essays/<%= e.title %>/Edit">Edit</a></button>
+                </div>
+              </div>
+            <%})%>
+        <%}%>
+        </main>
+    <%- include ('footer.ejs')%>
+
+</body>
+</html>

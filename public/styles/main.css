@@ -1,0 +1,141 @@
+body{
+    margin:0;
+    font-family: "Amazon Ember", "Amazon Ember Display", "Helvetica Neue", Arial, Helvetica, sans-serif;  
+    background-image: url("/styles/background.jpg") ;
+    background-size: cover;
+    color:#232f3e
+}
+
+header{
+    background-color: rgb(225, 194, 116);
+    position: absolute;
+    left: 0;
+    top:0;
+    right:0;
+    height: 50px;
+}
+#container{
+    display:flex;
+    gap:60px;
+    position: absolute;
+    right:60px;
+    top:20px;
+}
+
+#container a{
+    font-weight: bolder;
+    text-decoration: none;
+    color: rgb(37, 16, 16);
+    font-size: larger;
+}
+#container div:hover{
+    transform: scale(1.2);
+}
+h1{
+    margin: 0;
+    padding: 3px;
+    font-family: "Inter", "Amazon Ember", "Helvetica Neue", Arial, sans-serif; 
+    font-weight: 700;                      
+    color: #232f3e;  
+    font-style: normal;
+    font-size:2rem;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+footer{
+    position:sticky;
+    bottom: 0;
+    width: 100%;
+    height:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    left:0;
+    margin-top: 250px;
+    font-size: larger;
+    background-color: rgb(225, 194, 116);
+}
+
+.home{
+    position: absolute;
+    top:10%;
+    left:44%;
+}
+
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 150px;
+}
+.text{
+    height: 50px;
+    width: 500px;
+    border-radius: 40px;
+}
+.submit{
+    height: 50px;
+    width: 90px;
+    border-radius: 40px;
+}
+.submit:hover{
+    background-color:  #232f3e;
+    color: rgb(225, 194, 116);
+}
+.title{
+    height: 50px;
+    width: 90px;
+    border-radius: 40px;
+}
+.essay a{
+    text-decoration: none;
+    color: #232f3e;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: right; 
+    width: 100px;      
+    border: 1px solid lightgray; 
+    border-style: none;
+    font-weight: bolder;
+}
+button{
+    background-color:  rgb(225, 194, 116);
+    color: #232f3e;
+    border-radius: 10px;
+    margin-left: 50px;
+}
+button:hover{
+    background-color: #232f3e;
+    transform: scale(1.2);
+    a{color:rgb(225, 194, 116)}
+}
+
+.essay{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 10px;
+    gap:200px
+} 
+
+.essay1{
+    text-align: center;
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-size: 30px;
+    font-style: normal;
+}
+.title1{
+    text-align: center;
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 40px;
+}
+
+input{
+    background-color:  rgb(225, 194, 116);
+    color: #232f3e;
+    border-color: rgb(37, 33, 28);
+}
